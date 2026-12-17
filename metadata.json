@@ -1,0 +1,6 @@
+{
+  "name": "AirSense",
+  "description": "Real-time local air quality map and 24-hour wind pollution dispersion predictor.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
